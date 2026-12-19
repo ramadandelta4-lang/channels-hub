@@ -102,13 +102,13 @@ function render(){
     var vids = (c.videos || []).slice(0,3).map(function(v){
       return '<a class="vid" href="https://www.youtube.com/watch?v=' + v.id + '" target="_blank" rel="noopener">' +
         '<img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg">' +
-        '<div class="t">' + esc(v.t) + '</div>' +
+        '<div class="t" dir="auto">' + esc(v.t) + '</div>' +
         '<div class="d">' + dateAr(v.p) + '</div></a>';
     }).join('');
     return '<div class="card">' +
       '<div class="chead">' +
         '<div class="ava" style="background:' + c.color + '">' + esc(c.name.trim().charAt(0)) + '</div>' +
-        '<div><div class="cname">' + esc(c.name) + '</div><div class="chandle">' + esc(c.handle) + '</div></div>' +
+        '<div><div class="cname" dir="auto">' + esc(c.name) + '</div><div class="chandle">' + esc(c.handle) + '</div></div>' +
       '</div>' +
       '<div class="cdesc">' + esc(c.desc) + '</div>' +
       '<div class="stats"><span><b>' + ar(c.subs) + '</b> مشترك</span><span><b>' + ar(c.count) + '</b> فيديو</span></div>' +
@@ -123,7 +123,7 @@ function render(){
   document.getElementById('other').innerHTML = OTHERS.map(function(o){
     return '<div class="card plat">' +
       '<div class="pico" style="background:' + o.color + '">' + o.icon + '</div>' +
-      '<div class="ptxt"><div class="pname">' + esc(o.name) + '</div>' + (o.handle ? '<div class="chandle">' + esc(o.handle) + '</div>' : '') + '<div class="psub">' + esc(o.sub) + '</div></div>' +
+      '<div class="ptxt"><div class="pname" dir="auto">' + esc(o.name) + '</div>' + (o.handle ? '<div class="chandle">' + esc(o.handle) + '</div>' : '') + '<div class="psub">' + esc(o.sub) + '</div></div>' +
       '<a class="go" href="' + o.url + '" target="_blank" rel="noopener">افتح</a>' +
     '</div>';
   }).join('');
