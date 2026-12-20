@@ -1,15 +1,8 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "channels": [
   {
    "k": "maghamrat",
-   "name": "مغامرات رمضون",
-   "handle": "@maghamratramdoon",
-   "url": "https://www.youtube.com/@maghamratramdoon",
-   "subs": 20,
-   "count": 54,
-   "desc": "كروت ومواقف رمضون",
-   "color": "#b98a2f",
    "videos": [
     {
      "id": "qyc41QRUFVg",
@@ -45,13 +38,6 @@
   },
   {
    "k": "ramadan",
-   "name": "منوعات رمضون",
-   "handle": "@ramadanmohamed4005",
-   "url": "https://www.youtube.com/@ramadanmohamed4005",
-   "subs": 8,
-   "count": 31,
-   "desc": "شغل وإدارة ومندوب من الصفر",
-   "color": "#1e3358",
    "videos": [
     {
      "id": "daJfBDZ74F0",
@@ -87,13 +73,6 @@
   },
   {
    "k": "nour",
-   "name": "نور الهدى",
-   "handle": "@user-gm1kz5lh1o",
-   "url": "https://www.youtube.com/channel/UCSkZkr34RaaubtYWg-u5oEQ",
-   "subs": 98,
-   "count": 31,
-   "desc": "أحاديث وقصص القرآن",
-   "color": "#2f6b52",
    "videos": [
     {
      "id": "-9Qhfo1t8dM",
@@ -129,13 +108,6 @@
   },
   {
    "k": "minimba",
-   "name": "Mini MBA من الصفر",
-   "handle": "@MiniMBAFromZero",
-   "url": "https://www.youtube.com/@MiniMBAFromZero",
-   "subs": 2,
-   "count": 6,
-   "desc": "أساسيات الإدارة والفلوس",
-   "color": "#8a4b2f",
    "videos": [
     {
      "id": "YJziXqC0ev0",
